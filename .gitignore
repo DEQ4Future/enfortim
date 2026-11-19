@@ -2,4 +2,6 @@
 *.pdf
 # Materials pedagògics publicats a la Biblioteca oberta
 !recursos/*.pdf
+# Notes de premsa publicades a la pàgina Premsa
+!premsa/*.pdf
 *.docx
