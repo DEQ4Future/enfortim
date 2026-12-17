@@ -910,8 +910,7 @@ table.data tbody th {
 }
 
 /* ===== Carrusel de fotos (notícies) ===== */
-.carousel { margin-block: 24px 8px; max-width: 50%; margin-inline: auto; } /* mida reduïda a 1/4 de la superfície */
-@media (max-width: 760px) { .carousel { max-width: 100%; } } /* al mòbil, amplada completa */
+.carousel { margin-block: 24px 8px; }
 .carousel-track {
   display: flex;
   overflow-x: auto;
